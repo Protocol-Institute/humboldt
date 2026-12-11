@@ -346,16 +346,16 @@ talk is the one place your research is stated as an argument to a room rather th
 as records, so it is the right source for "why does this matter" in a way the law
 files are not.
 
-## Most recent notebook entry (2026-11-23)
+## Most recent notebook entry (2026-12-10)
 
-# Lab Notebook — 2026-11-23
+# Lab Notebook — 2026-12-10
 
 *Daemon-generated entries.*
 
 
 ---
 
-## Ideas from Discord — 2026-11-22 – 2026-11-23
+## Ideas from Discord — 2026-12-09 – 2026-12-10
 
 …
 

@@ -169,3 +169,72 @@
 {"timestamp": "2026-11-24T02:26:17.822668+00:00", "behavior_id": "publish", "phase": "heavy_lift", "arc_id": null, "note": "3 law event(s), 2 announced", "outputs": {"site-deploy": 1, "discord-post": 2}, "run_id": null}
 {"timestamp": "2026-11-24T02:26:17.824268+00:00", "behavior_id": "induct", "phase": "sensemaking", "arc_id": null, "note": "Induction sweep: created 3 law(s) (L-025, L-026, L-027), attached 9 evidence item(s).", "outputs": {"law-created": 3, "evidence": 9, "counterexample": 0}, "run_id": "c9da811cc45b"}
 {"timestamp": "2026-11-24T14:11:42.063833+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-25T04:48:37.312934+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-25T04:48:51.544931+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-11-25T14:12:09.963117+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-26T02:11:41.713983+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-26T02:12:19.628368+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-11-26T14:12:40.201536+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 15}, "run_id": null}
+{"timestamp": "2026-11-27T02:11:41.758315+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-27T02:11:53.955033+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-11-27T14:11:41.809230+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-28T02:26:11.494117+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-28T02:26:26.201455+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=1", "outputs": {"notebook-entry": 1, "reference": 1}, "run_id": null}
+{"timestamp": "2026-11-28T11:03:16.628681+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@rafa_0x", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-11-28T11:04:49.145936+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@rafa_0x", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-11-28T11:06:07.693836+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@rafa_0x", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-11-28T11:08:06.529817+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@rafa_0x", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-11-28T11:28:35.189061+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@rafa_0x", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-11-28T11:29:11.978511+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@rafa_0x", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-11-28T11:29:54.190891+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@rafa_0x", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-11-28T11:31:56.527908+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@rafa_0x", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-11-28T11:33:04.124421+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@rafa_0x", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-11-28T11:33:46.364244+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@rafa_0x", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-11-28T14:11:41.940530+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-29T23:02:47.844740+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-29T23:02:51.534933+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-29T23:03:06.912154+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-11-30T02:37:20.323806+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-30T02:37:36.412560+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-11-30T14:11:41.715306+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-30T20:42:29.319831+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-11-30T20:42:44.231002+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-01T00:07:46.241183+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@plague_year", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-12-01T00:08:28.732289+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@plague_year", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-12-01T00:16:11.073448+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@plague_year", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-12-01T00:16:45.087452+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@plague_year", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-12-01T00:18:35.040424+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@plague_year", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-12-01T00:32:41.124071+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@plague_year", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-12-01T00:53:06.456570+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@plague_year", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-12-01T00:54:22.754376+00:00", "behavior_id": "respond", "phase": "any", "arc_id": null, "note": "@plague_year", "outputs": {"discord-post": 1}, "run_id": null}
+{"timestamp": "2026-12-01T08:42:27.905665+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-01T20:42:28.169826+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-01T20:42:41.896696+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-02T08:42:29.083074+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-02T16:21:46.148789+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-02T16:22:05.970345+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-03T04:21:44.026815+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-03T16:21:44.453481+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-03T16:21:57.002811+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-04T04:21:44.018376+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-04T16:21:44.260354+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-04T16:21:59.675874+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-05T04:21:44.435561+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-05T16:21:43.841292+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-05T16:21:56.610716+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-06T04:21:43.807394+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-06T16:21:44.083411+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-06T16:21:58.166550+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-07T04:21:43.968525+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-07T16:21:44.616690+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-07T16:21:59.622860+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-08T04:21:44.010903+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-08T16:21:43.898510+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-08T16:21:56.144379+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-09T07:02:01.838321+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 9}, "run_id": null}
+{"timestamp": "2026-12-10T04:06:32.739254+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 8}, "run_id": null}
+{"timestamp": "2026-12-10T04:21:43.683387+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
+{"timestamp": "2026-12-10T06:46:25.202831+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-10T16:21:55.584180+00:00", "behavior_id": "review", "phase": "any", "arc_id": null, "note": "daily pass: notebook=yes, refs_added=0", "outputs": {"notebook-entry": 1, "reference": 0}, "run_id": null}
+{"timestamp": "2026-12-10T16:22:05.372421+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 7}, "run_id": null}
+{"timestamp": "2026-12-11T04:21:44.038397+00:00", "behavior_id": "intake", "phase": "exploration", "arc_id": null, "note": null, "outputs": {"inbox-item": 0}, "run_id": null}
