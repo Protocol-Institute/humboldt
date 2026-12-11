@@ -6,6 +6,30 @@ Most recent entry first.
 
 ---
 
+## 2026-12-10 (session 43) — Python environment check; housekeeping
+
+**Tracks active:** T2
+**Daemon PID:** 1836 (running, not restarted)
+
+Devops asked every project to check its exposure to Homebrew's python3 moving to 3.15. Humboldt
+was already safe, because the daemon and publish-site run from the 3.14 `.venv`. Added a pinned
+`requirements.txt` (a test rebuild matched the live venv exactly), corrected the setup docs, and
+removed publish_site.py's fallback to Homebrew python, which lacks our packages. `.venv` is now
+Dropbox-ignored.
+
+Housekeeping: emptied the 42 MB daemon.err and ran `inbox cleanup` (701 triaged discards, all over
+30 days old, recoverable from git). Confirmed that humboldt.exe.xyz holds no code: the daemon still
+runs only on the laptop. Discord captures naming outside water-data organizations were left
+uncommitted, because this repo is public and the daemon pushes main.
+
+**Open (next session):**
+- Decide whether the held-back water-data captures may be public
+- Triage the inbox (about 500 items)
+- VM cutover (plans/phase5-vm-cutover.md), not started
+- daemon.err has no rotation
+
+---
+
 ## 2026-11-24 (session 42, continued) — admin key, Sonnet 5.5 switch, triage diagnosis, two bug fixes
 
 **Tracks active:** T2

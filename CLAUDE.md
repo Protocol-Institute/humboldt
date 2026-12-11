@@ -21,16 +21,21 @@ Humboldt is the Protocol Institute's artificial researcher — an independent in
 
 ## Python
 
-Use `/opt/homebrew/bin/python3` (Python 3.14). Activate venv before running scripts:
+Use the project venv, `.venv/` (Python **3.14**, pinned). Never bare Homebrew `python3`: it moves between
+versions (3.15 since 2026-12-05) and has none of our packages. The launchd daemon and `publish-site` call
+`.venv/bin/python3` directly. In a shell, activate it before running scripts:
 
 ```bash
 source .venv/bin/activate
 ```
 
-Install deps:
+Rebuild it (needed if Homebrew's `python@3.14` is ever uninstalled). `requirements.txt` holds the exact
+versions; regenerate it with `.venv/bin/pip freeze` after adding a package:
 
 ```bash
-pip install voyageai pinecone anthropic python-dotenv pyyaml ruamel.yaml rich pypdf markdown
+/opt/homebrew/bin/python3.14 -m venv --clear .venv
+xattr -w com.dropbox.ignored 1 .venv     # 123 MB, keep it out of Dropbox
+.venv/bin/python -m pip install -r requirements.txt
 ```
 
 ---

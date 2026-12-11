@@ -15,8 +15,9 @@ from pathlib import Path
 
 _ROOT = Path(__file__).parent.parent
 _SITE = _ROOT / "humboldt-site"
+# No fallback to Homebrew python3: it lacks our packages, so a build under it stops
+# partway (a partial site was deployed that way on 2026-10-17).
 _VENV_PYTHON = _ROOT / ".venv" / "bin" / "python3"
-_PYTHON = str(_VENV_PYTHON) if _VENV_PYTHON.exists() else "/opt/homebrew/bin/python3"
 _CF_ACCOUNT_ID = "7e8c7969b2464d23795c555bc6a32af8"
 _CF_PROJECT = "humboldt"
 
@@ -51,7 +52,11 @@ def publish_site(dry_run: bool = False, verbose: bool = True) -> bool:
         if verbose:
             print(msg)
 
-    result = subprocess.run([_PYTHON, "build.py"], cwd=_SITE)
+    if not _VENV_PYTHON.exists():
+        log(f"{_VENV_PYTHON} not found. Rebuild the venv (CLAUDE.md > Python).")
+        return False
+
+    result = subprocess.run([str(_VENV_PYTHON), "build.py"], cwd=_SITE)
     if result.returncode != 0:
         log(f"Build failed (exit {result.returncode})")
         return False

@@ -5,7 +5,7 @@ name = "humboldt"
 pages_build_output_dir = "dist"
 
 # Build + deploy (run from humboldt-site/ directory):
-#   python3 build.py
+#   ../.venv/bin/python3 build.py   (never bare python3; check it succeeds before deploying)
 #   CLOUDFLARE_ACCOUNT_ID=7e8c7969b2464d23795c555bc6a32af8 \
 #   CLOUDFLARE_API_TOKEN=<token from ../.env.keys> \
 #   npx wrangler pages deploy dist --project-name humboldt

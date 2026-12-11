@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Build the Humboldt standalone subsite.
 
 Generates dist/ from source data in the humboldt repo:
@@ -18,8 +17,8 @@ Also injects live system prompt into functions/chat.js:
 
 Usage:
   cd humboldt-site/
-  python3 build.py             # generate dist/ + inject system prompt
-  python3 build.py --serve     # generate + serve on localhost:8765
+  ../.venv/bin/python3 build.py          # generate dist/ + inject system prompt
+  ../.venv/bin/python3 build.py --serve  # generate + serve on localhost:8765
 """
 
 import json

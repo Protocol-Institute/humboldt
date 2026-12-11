@@ -100,9 +100,10 @@ Humboldt draws on the Protocol Institute's research library via the c3po Pinecon
 ## Development Setup
 
 ```bash
-/opt/homebrew/bin/python3 -m venv .venv
+/opt/homebrew/bin/python3.14 -m venv .venv
+xattr -w com.dropbox.ignored 1 .venv
 source .venv/bin/activate
-pip install voyageai pinecone anthropic python-dotenv pyyaml rich
+pip install -r requirements.txt
 
 cp .env.template .env
 # Fill values from ../protocol-institute/.env.keys

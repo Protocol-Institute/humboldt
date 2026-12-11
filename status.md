@@ -4,6 +4,14 @@ Activity log for the Humboldt research agent. One entry per work session, most r
 
 ---
 
+## 2026-12-10 (session 43) — Python environment check; housekeeping
+
+**Daemon PID:** 1836 (laptop, running, unpaused). The VM holds no code yet.
+
+- `.venv` (3.14) is safe from the Homebrew 3.15 move; added `requirements.txt`.
+- Emptied daemon.err, ran `inbox cleanup`, committed the daemon's captures.
+- **Open:** held-back water-data captures (public repo), inbox triage, VM cutover.
+
 ## 2026-11-24 (session 42, continued) — site chat on Sonnet 5.5; triage rate explained
 
 **Daemon PID:** 40259 (running, unpaused).
