@@ -19,11 +19,10 @@ Dropbox-ignored.
 
 Housekeeping: emptied the 42 MB daemon.err and ran `inbox cleanup` (701 triaged discards, all over
 30 days old, recoverable from git). Confirmed that humboldt.exe.xyz holds no code: the daemon still
-runs only on the laptop. Discord captures naming outside water-data organizations were left
-uncommitted, because this repo is public and the daemon pushes main.
+runs only on the laptop. Discord captures naming outside water-data organizations were held
+back at first because this repo is public, then committed with Venkat's approval.
 
 **Open (next session):**
-- Decide whether the held-back water-data captures may be public
 - Triage the inbox (about 500 items)
 - VM cutover (plans/phase5-vm-cutover.md), not started
 - daemon.err has no rotation
