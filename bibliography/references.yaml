@@ -795,3 +795,73 @@ references:
     reporting proposal and participating organizations.
   type: article
   url: https://streamlinewaterdataca.org/
+- added: '2026-12-24'
+  id: ref-2026-12-24-062
+  snippet: Tangles and systemic failure modes relate to complexity dynamics and resistance
+    to restructuring
+  sort_date: null
+  sort_notes: ''
+  sort_reason: ''
+  source: 'Discord #🔍-protocol-watch'
+  status: unsorted
+  title: Article on cable identification and 'rat king' phenomenon when tangles of
+    systems go wrong
+  type: article
+  url: https://optional.is/required/2026/09/24/cable-identification/
+- added: '2026-12-24'
+  id: ref-2026-12-24-063
+  snippet: Unclear relevance without additional context; marked for review
+  sort_date: null
+  sort_notes: ''
+  sort_reason: ''
+  source: 'Discord #🔍-protocol-watch'
+  status: unsorted
+  title: BBC Sounds resource on protocol or systems topic
+  type: article
+  url: https://www.bbc.co.uk/sounds/play/m00358gm
+- added: '2026-12-24'
+  id: ref-2026-12-24-064
+  snippet: Live case study of protocol redesign and adoption dynamics
+  sort_date: null
+  sort_notes: ''
+  sort_reason: ''
+  source: 'Discord #🔍-protocol-watch'
+  status: unsorted
+  title: Introductory documentation for Idno 2.0 protocol system
+  type: article
+  url: https://werd.io/introducing-idno-2-0/
+- added: '2026-12-24'
+  id: ref-2026-12-24-065
+  snippet: Meta-tool for capturing protocol observations; suggests existing infrastructure
+    for hypothesis monitoring
+  sort_date: null
+  sort_notes: ''
+  sort_reason: ''
+  source: 'Discord #🔍-protocol-watch'
+  status: unsorted
+  title: Protocol watch system/dashboard for monitoring protocol dynamics
+  type: article
+  url: https://protocolized.reality.design/#view=watch
+- added: '2026-12-24'
+  id: ref-2026-12-24-066
+  snippet: Directly relevant to protocol ossification under adoption pressure
+  sort_date: null
+  sort_notes: ''
+  sort_reason: ''
+  source: 'Discord #🔍-protocol-watch'
+  status: unsorted
+  title: Research paper on protocol dynamics and adoption
+  type: article
+  url: https://huggingface.co/papers/2611.36564
+- added: '2026-12-24'
+  id: ref-2026-12-24-067
+  snippet: Potential source for protocol failure modes and security-related coordination
+    breakdowns
+  sort_date: null
+  sort_notes: ''
+  sort_reason: ''
+  source: 'Discord #🔍-protocol-watch'
+  status: unsorted
+  title: Security Zines resource collection
+  type: article
+  url: https://securityzines.com
