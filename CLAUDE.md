@@ -42,11 +42,7 @@ xattr -w com.dropbox.ignored 1 .venv     # 123 MB, keep it out of Dropbox
 
 ## Keys
 
-PI keys are stored in `../.env.keys` and inventoried in `../admin/keys.md`. Copy to `.env` (gitignored) before running scripts. After creating `.env`:
-
-```bash
-xattr -w com.dropbox.ignored 1 .env
-```
+PI keys are stored in `../.env.keys` and inventoried in `../admin/keys.md`. Copy to `.env` (gitignored) before running scripts. *(Policy changed 2026-12-24: the Dropbox-ignore step that used to follow here is no longer required. Dropbox sync of `.env` is an accepted risk; `.gitignore` is still required. See `Code/devops/security-policy.md` Rule 6.)*
 
 All PI org keys. No personal keys used.
 

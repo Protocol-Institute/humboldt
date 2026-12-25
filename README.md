@@ -107,7 +107,7 @@ pip install -r requirements.txt
 
 cp .env.template .env
 # Fill values from ../protocol-institute/.env.keys
-xattr -w com.dropbox.ignored 1 .env
+# (policy changed 2026-12-24: no Dropbox-ignore step any more; see Code/devops/security-policy.md Rule 6)
 ```
 
 ---

@@ -403,7 +403,7 @@ The shared Pinecone index means Humboldt benefits immediately from every new cor
 ## Security
 
 Keys follow the Protocol Institute security policy (`../admin/security.md`):
-- All secrets in `.env` (gitignored, Dropbox-ignored)
+- All secrets in `.env` (gitignored; Dropbox-synced, an accepted risk since the 2026-12-24 policy change, `Code/devops/security-policy.md` Rule 6)
 - Values sourced from `../protocol-institute/.env.keys`
 - Keys registered in `../admin/keys.md`
 - Humboldt reuses c3po keys (VOYAGE, PINECONE, ANTHROPIC) — no new key provisioning required
